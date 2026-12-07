@@ -1,0 +1,28 @@
+{
+  "id": "deadlift",
+  "display_name": "데드리프트",
+  "load_point": "hands",
+  "default_bar_position": "hands",
+  "rep_signal": "bar_y",
+  "first_phase": "concentric",
+  "dofs": ["ankle", "knee", "hip", "l5s1", "shoulder", "elbow"],
+  "key_joints": ["l5s1", "hip", "knee"],
+  "group_roles": {
+    "glutes": "target",
+    "hamstrings": "target",
+    "adductors": "synergist",
+    "quadriceps": "synergist",
+    "erectors": "compensator",
+    "calves": "synergist",
+    "lats": "synergist",
+    "hip_flexors": "antagonist",
+    "abdominals": "antagonist",
+    "dorsiflexors": "antagonist",
+    "triceps": "other",
+    "elbow_flexors": "other",
+    "pectorals": "other",
+    "anterior_deltoid": "other",
+    "lateral_deltoid": "other"
+  },
+  "report_groups": ["glutes", "hamstrings", "erectors", "quadriceps", "adductors"]
+}

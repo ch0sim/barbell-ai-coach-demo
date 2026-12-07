@@ -1,0 +1,30 @@
+{
+  "id": "row",
+  "display_name": "바벨 로우",
+  "load_point": "hands",
+  "default_bar_position": "hands",
+  "rep_signal": "bar_y",
+  "first_phase": "concentric",
+  "dofs": ["ankle", "knee", "hip", "l5s1", "shoulder", "elbow"],
+  "key_joints": ["shoulder", "elbow", "l5s1"],
+  "group_roles": {
+    "lats": "target",
+    "posterior_deltoid": "target",
+    "elbow_flexors": "synergist",
+    "erectors": "compensator",
+    "hamstrings": "compensator",
+    "glutes": "compensator",
+    "adductors": "compensator",
+    "triceps": "other",
+    "quadriceps": "other",
+    "calves": "other",
+    "pectorals": "antagonist",
+    "anterior_deltoid": "antagonist",
+    "lateral_deltoid": "other",
+    "hip_flexors": "antagonist",
+    "abdominals": "antagonist",
+    "dorsiflexors": "antagonist"
+  },
+  "report_groups": ["lats", "posterior_deltoid", "elbow_flexors", "erectors", "hamstrings"],
+  "_limitations": "승모근 중·하부와 능형근(견갑을 모으는 근육)은 근육 모델(MoBL-ARMS)에 없어 계산에서 빠진다. 견갑 움직임도 측면 2D 에서 보이지 않는다."
+}

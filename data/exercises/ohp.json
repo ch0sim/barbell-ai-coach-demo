@@ -1,0 +1,29 @@
+{
+  "id": "ohp",
+  "display_name": "오버헤드프레스",
+  "load_point": "hands",
+  "default_bar_position": "hands",
+  "rep_signal": "bar_y",
+  "first_phase": "concentric",
+  "dofs": ["ankle", "knee", "hip", "l5s1", "shoulder", "elbow"],
+  "key_joints": ["shoulder", "elbow", "l5s1"],
+  "default_shoulder_flare_deg": 0.0,
+  "group_roles": {
+    "anterior_deltoid": "target",
+    "lateral_deltoid": "target",
+    "triceps": "synergist",
+    "pectorals": "synergist",
+    "erectors": "compensator",
+    "glutes": "other",
+    "quadriceps": "other",
+    "hamstrings": "other",
+    "adductors": "other",
+    "calves": "other",
+    "hip_flexors": "other",
+    "abdominals": "other",
+    "dorsiflexors": "other",
+    "lats": "antagonist",
+    "elbow_flexors": "antagonist"
+  },
+  "report_groups": ["anterior_deltoid", "lateral_deltoid", "triceps", "pectorals", "erectors"]
+}

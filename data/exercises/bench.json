@@ -1,0 +1,20 @@
+{
+  "id": "bench",
+  "display_name": "벤치프레스",
+  "load_point": "hands",
+  "default_bar_position": "hands",
+  "rep_signal": "bar_y",
+  "first_phase": "eccentric",
+  "dofs": ["shoulder", "elbow"],
+  "key_joints": ["shoulder", "elbow"],
+  "default_shoulder_flare_deg": 45.0,
+  "group_roles": {
+    "pectorals": "target",
+    "triceps": "synergist",
+    "anterior_deltoid": "synergist",
+    "lateral_deltoid": "other",
+    "lats": "antagonist",
+    "elbow_flexors": "antagonist"
+  },
+  "report_groups": ["pectorals", "triceps", "anterior_deltoid"]
+}

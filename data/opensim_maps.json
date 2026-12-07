@@ -1,0 +1,57 @@
+{
+  "_doc": [
+    "OpenSim(Rajagopal 2016 / LaiUhlrich 2022 계열, OpenCap 기본 모델) 이름 ↔ 내부 이름과 부호.",
+    "sign: 내부 해부학 부호 = sign × OpenSim 값.",
+    "status: model_verified = OpenCap 기본 모델 LaiUhlrich2022.osim 에서 이름 존재와 좌표 + 방향(기하)을 확인 (tools/derive_anatomy_from_osim.py). 실제 OpenCap 출력 파일(.mot/.sto 열 이름·단위)과는 아직 미대조.",
+    "status: unverified = 문헌·모델 관례 기반, 실제 파일 미대조."
+  ],
+  "coordinates": {
+    "_internal_angle": "해부학 관절각 (deg): ankle=배측굴곡, knee=굴곡, hip=굴곡, l5s1=굴곡, shoulder=굴곡, elbow=굴곡",
+    "hip_flexion_{s}":  {"joint": "hip",      "sign": 1.0},
+    "knee_angle_{s}":   {"joint": "knee",     "sign": 1.0},
+    "ankle_angle_{s}":  {"joint": "ankle",    "sign": 1.0},
+    "lumbar_extension": {"joint": "l5s1",     "sign": -1.0},
+    "arm_flex_{s}":     {"joint": "shoulder", "sign": 1.0},
+    "elbow_flex_{s}":   {"joint": "elbow",    "sign": 1.0},
+    "status": "model_verified",
+    "_check": "LaiUhlrich2022.osim: hip_flexion + 무릎 전방, knee_angle + 발목 후방, ankle_angle + 발가락 위, lumbar_extension + 어깨 후방, arm_flex + 팔꿈치 전방, elbow_flex + 손 전방 — 모두 확인"
+  },
+  "id_moments": {
+    "_doc": "Inverse Dynamics .sto: '<coordinate>_moment' = 좌표 + 방향 일반화 힘. 내부 해부학 모멘트 부호로 변환.",
+    "hip_flexion_{s}_moment":  {"joint": "hip",      "sign": -1.0, "_why": "OpenSim + = 굴곡 방향, 내부 + = 신전"},
+    "knee_angle_{s}_moment":   {"joint": "knee",     "sign": -1.0, "_why": "OpenSim + = 굴곡, 내부 + = 신전"},
+    "ankle_angle_{s}_moment":  {"joint": "ankle",    "sign": -1.0, "_why": "OpenSim + = 배측굴곡, 내부 + = 족저굴곡"},
+    "lumbar_extension_moment": {"joint": "l5s1",     "sign": 1.0,  "_why": "OpenSim + = 신전, 내부 + = 신전"},
+    "arm_flex_{s}_moment":     {"joint": "shoulder", "sign": 1.0,  "_why": "OpenSim + = 굴곡, 내부 + = 굴곡"},
+    "elbow_flex_{s}_moment":   {"joint": "elbow",    "sign": -1.0, "_why": "OpenSim + = 굴곡, 내부 + = 신전"},
+    "status": "model_verified",
+    "_check": "일반화 힘은 좌표 + 방향이 + 이므로 좌표 부호 확인으로 함께 확인됨. '_moment' 접미사 열 이름은 실제 ID 출력으로 미대조."
+  },
+  "joint_reactions": {
+    "_doc": "JointReaction .sto: '<joint>_on_<child>_in_<child>_fx|fy|fz'. 자식 분절 프레임: x 전방, y 근위(위), z 우측. 압축 = −fy, 전방 전단 하중 = −fx.",
+    "walker_knee_{s}": "knee",
+    "hip_{s}": "hip",
+    "ankle_{s}": "ankle",
+    "back": "l5s1",
+    "acromial_{s}": "shoulder",
+    "elbow_{s}": "elbow",
+    "status": "model_verified",
+    "_check": "관절 이름 6개 모두 모델에 존재. 중립 자세에서 femur/tibia/talus/torso 프레임 x = ground 전방, y = 위 확인. JR 열 이름 형식은 실제 출력으로 미대조."
+  },
+  "muscles": {
+    "_doc": "Static Optimization force .sto 의 근육(섬유 다발) → 내부 근육 모델. 합산. Rajagopal 모델에는 요추·상지 근육이 없어 내장 솔버가 채운다.",
+    "vasti":            ["vaslat_{s}", "vasmed_{s}", "vasint_{s}"],
+    "rectus_femoris":   ["recfem_{s}"],
+    "gluteus_maximus":  ["glmax1_{s}", "glmax2_{s}", "glmax3_{s}"],
+    "hamstrings":       ["bflh_{s}", "semimem_{s}", "semiten_{s}"],
+    "biceps_femoris_short": ["bfsh_{s}"],
+    "adductor_magnus":  ["addmagDist_{s}", "addmagIsch_{s}", "addmagMid_{s}", "addmagProx_{s}"],
+    "adductor_longus_brevis": ["addlong_{s}", "addbrev_{s}"],
+    "iliopsoas":        ["iliacus_{s}", "psoas_{s}"],
+    "gastrocnemius":    ["gasmed_{s}", "gaslat_{s}"],
+    "soleus":           ["soleus_{s}"],
+    "tibialis_anterior": ["tibant_{s}"],
+    "status": "model_verified",
+    "_check": "근육 다발 이름 모두 LaiUhlrich2022.osim 에 존재 (anatomy_params.json 의 같은 근육과 같은 다발 구성)."
+  }
+}

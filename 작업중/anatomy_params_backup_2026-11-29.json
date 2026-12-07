@@ -1,0 +1,2454 @@
+{
+ "_doc": [
+  "근육(모델 단위)별 PCSA, 비장력, 관절별 모멘트 암 테이블, 관절 접촉력 계산용 작용선 각도 테이블.",
+  "moment_arm_m 부호: 해당 관절의 해부학 + 모멘트(DESIGN §3.4: 발목 족저굴곡, 무릎 신전, 고관절 신전, L5/S1 신전, 어깨 굴곡, 팔꿈치 신전)를 만들면 +.",
+  "테이블 x축 = 해부학 관절각(deg): ankle=배측굴곡, knee=굴곡, hip=굴곡, l5s1=굴곡, shoulder=굴곡, elbow=굴곡. 범위 밖은 끝값 유지(외삽 안 함).",
+  "line_of_action_deg: 원위 분절에 가해지는 근력 방향과 '근위 쪽을 향한 장축' 사이 각. + = 해부학적 전방. 0 이면 순수 압축.",
+  "bilateral=true 는 좌우 합(척추기립근·복직근). 그 외는 한쪽 기준.",
+  "status: model = OpenSim 모델(tools/derive_anatomy_from_osim.py)에서 계산한 값(개인차 미반영), verified = 원문 대조 완료, partial = 범위 일치, unverified = 문헌 경향 기반 초기 근사(원문 미대조)."
+ ],
+ "specific_tension_n_per_cm2": 60.0,
+ "_specific_tension_source": "OpenSim 하지 모델 통상값 약 60~61 N/cm² (Gemini 대조: 모델별 25~61 N/cm², 요추 모델 34~100 N/cm²)",
+ "muscles": {
+  "vasti": {
+   "group": "quadriceps",
+   "bilateral": false,
+   "pcsa_cm2": 159.9,
+   "f_max_n": 9594.0,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): vaslat_r 5148.8 + vasmed_r 2747.8 + vasint_r 1697.4 = 9594 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "moment_arm_m": [
+      0.0384,
+      0.0426,
+      0.0432,
+      0.0421,
+      0.0395,
+      0.037,
+      0.0345,
+      0.0296,
+      0.0246,
+      0.0197,
+      0.0176,
+      0.0191,
+      0.0234,
+      0.021,
+      0.0215
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "beta_deg": [
+      13.8,
+      11.0,
+      8.4,
+      5.7,
+      3.0,
+      0.3,
+      -2.1,
+      -4.7,
+      -7.3,
+      -10.1,
+      -12.9,
+      -15.5,
+      -17.3,
+      -18.3,
+      -17.9
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "ratio": [
+      0.715,
+      0.831,
+      0.886,
+      0.916,
+      0.917,
+      0.923,
+      0.922,
+      0.856,
+      0.78,
+      0.691,
+      0.7,
+      0.859,
+      1.172,
+      1.121,
+      1.132
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   },
+   "notes": "슬개건 구간까지 근육 경로에 포함된 모델: 작용선은 슬개건이 경골을 당기는 방향."
+  },
+  "rectus_femoris": {
+   "group": "quadriceps",
+   "bilateral": false,
+   "pcsa_cm2": 36.53,
+   "f_max_n": 2191.7,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): recfem_r 2191.7 = 2191.7 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "moment_arm_m": [
+      -0.021,
+      -0.028,
+      -0.0343,
+      -0.0399,
+      -0.0445,
+      -0.0481,
+      -0.0503,
+      -0.0511,
+      -0.0504,
+      -0.048,
+      -0.0439,
+      -0.0382,
+      -0.031,
+      -0.0224,
+      -0.0128
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    },
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "moment_arm_m": [
+      0.0434,
+      0.0457,
+      0.0464,
+      0.0462,
+      0.0445,
+      0.0425,
+      0.0402,
+      0.0354,
+      0.0301,
+      0.024,
+      0.0189,
+      0.0206,
+      0.0256,
+      0.0226,
+      0.0225
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "beta_deg": [
+      -5.8,
+      -4.7,
+      -3.7,
+      -2.8,
+      -2.1,
+      -1.6,
+      -1.2,
+      -1.1,
+      -1.2,
+      -1.6,
+      -2.2,
+      -3.1,
+      -4.2,
+      -5.5,
+      -7.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    },
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "beta_deg": [
+      13.7,
+      10.9,
+      8.4,
+      5.7,
+      3.0,
+      0.3,
+      -2.2,
+      -4.7,
+      -7.4,
+      -10.2,
+      -13.0,
+      -15.6,
+      -17.5,
+      -18.5,
+      -18.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "ratio": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    },
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "ratio": [
+      0.805,
+      0.89,
+      0.949,
+      1.005,
+      1.031,
+      1.058,
+      1.075,
+      1.023,
+      0.952,
+      0.842,
+      0.749,
+      0.928,
+      1.283,
+      1.206,
+      1.189
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "gluteus_maximus": {
+   "group": "glutes",
+   "bilateral": false,
+   "pcsa_cm2": 55.63,
+   "f_max_n": 3337.6,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): glmax1_r 983.8 + glmax2_r 1406 + glmax3_r 947.8 = 3337.6 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "moment_arm_m": [
+      0.0592,
+      0.062,
+      0.0621,
+      0.0605,
+      0.0582,
+      0.0563,
+      0.0536,
+      0.0501,
+      0.0461,
+      0.0416,
+      0.0377,
+      0.0338,
+      0.03,
+      0.0264,
+      0.0232
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "beta_deg": [
+      -33.5,
+      -29.2,
+      -24.6,
+      -19.8,
+      -15.5,
+      -12.6,
+      -9.3,
+      -5.7,
+      -1.9,
+      2.0,
+      5.5,
+      8.7,
+      11.7,
+      14.4,
+      16.6
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "ratio": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "hamstrings": {
+   "group": "hamstrings",
+   "bilateral": false,
+   "pcsa_cm2": 68.42,
+   "f_max_n": 4105.5,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): bflh_r 1313.2 + semimem_r 2201 + semiten_r 591.3 = 4105.5 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "moment_arm_m": [
+      0.0284,
+      0.038,
+      0.046,
+      0.0522,
+      0.0564,
+      0.0587,
+      0.0591,
+      0.0577,
+      0.0547,
+      0.0503,
+      0.0447,
+      0.038,
+      0.0304,
+      0.0222,
+      0.0135
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    },
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "moment_arm_m": [
+      -0.0324,
+      -0.0324,
+      -0.0329,
+      -0.0341,
+      -0.0356,
+      -0.0366,
+      -0.0369,
+      -0.0365,
+      -0.0352,
+      -0.0329,
+      -0.0296,
+      -0.0255,
+      -0.0205,
+      -0.0148,
+      -0.0085
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "beta_deg": [
+      -0.3,
+      -1.5,
+      -2.6,
+      -3.4,
+      -4.0,
+      -4.3,
+      -4.3,
+      -4.2,
+      -3.8,
+      -3.2,
+      -2.4,
+      -1.5,
+      -0.5,
+      0.6,
+      1.7
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    },
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "beta_deg": [
+      -2.2,
+      -12.0,
+      -21.8,
+      -31.5,
+      -41.2,
+      -51.0,
+      -60.9,
+      -71.0,
+      -81.3,
+      -91.7,
+      -102.2,
+      -113.0,
+      -123.9,
+      -134.9,
+      -146.1
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "ratio": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    },
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "ratio": [
+      1.179,
+      1.039,
+      0.949,
+      0.895,
+      0.867,
+      0.854,
+      0.851,
+      0.857,
+      0.869,
+      0.889,
+      0.921,
+      0.971,
+      1.064,
+      1.28,
+      1.5
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "adductor_magnus": {
+   "group": "adductors",
+   "bilateral": false,
+   "pcsa_cm2": 39.82,
+   "f_max_n": 2389.2,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): addmagDist_r 597.3 + addmagIsch_r 597.3 + addmagMid_r 597.3 + addmagProx_r 597.3 = 2389.2 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "moment_arm_m": [
+      -0.0069,
+      0.0009,
+      0.0086,
+      0.0159,
+      0.0224,
+      0.0279,
+      0.0323,
+      0.0355,
+      0.0374,
+      0.0382,
+      0.0377,
+      0.0362,
+      0.0338,
+      0.0305,
+      0.0264
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "beta_deg": [
+      8.0,
+      5.6,
+      2.9,
+      0.1,
+      -2.8,
+      -5.4,
+      -7.8,
+      -9.7,
+      -11.2,
+      -12.2,
+      -12.6,
+      -12.6,
+      -12.2,
+      -11.5,
+      -10.4
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "ratio": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "iliopsoas": {
+   "group": "hip_flexors",
+   "bilateral": false,
+   "pcsa_cm2": 40.8,
+   "f_max_n": 2447.9,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): iliacus_r 1021.1 + psoas_r 1426.8 = 2447.9 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "moment_arm_m": [
+      -0.0283,
+      -0.0281,
+      -0.0285,
+      -0.0293,
+      -0.0305,
+      -0.0318,
+      -0.0336,
+      -0.0357,
+      -0.0373,
+      -0.0384,
+      -0.0384,
+      -0.037,
+      -0.0329,
+      -0.0233,
+      -0.006
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "beta_deg": [
+      42.5,
+      42.3,
+      43.0,
+      44.3,
+      46.1,
+      48.2,
+      51.3,
+      55.0,
+      58.4,
+      61.4,
+      63.5,
+      64.2,
+      62.0,
+      52.4,
+      23.9
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "ratio": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "gastrocnemius": {
+   "group": "calves",
+   "bilateral": false,
+   "pcsa_cm2": 78.18,
+   "f_max_n": 4690.6,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): gasmed_r 3115.5 + gaslat_r 1575.1 = 4690.6 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "moment_arm_m": [
+      -0.0241,
+      -0.0228,
+      -0.0225,
+      -0.0229,
+      -0.0238,
+      -0.0251,
+      -0.0263,
+      -0.0275,
+      -0.0282,
+      -0.0284,
+      -0.028,
+      -0.0266,
+      -0.0236,
+      -0.0179,
+      -0.0071
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    },
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "moment_arm_m": [
+      0.0378,
+      0.0413,
+      0.0433,
+      0.0439,
+      0.0432,
+      0.0412,
+      0.0382,
+      0.0342,
+      0.0294
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "beta_deg": [
+      31.2,
+      30.4,
+      29.2,
+      27.8,
+      26.1,
+      24.2,
+      22.4,
+      20.8,
+      19.7,
+      19.1,
+      19.4,
+      20.6,
+      23.2,
+      28.2,
+      37.8
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    },
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "beta_deg": [
+      -2.5,
+      -1.9,
+      -1.6,
+      -1.5,
+      -1.7,
+      -2.1,
+      -2.6,
+      -3.4,
+      -4.3
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "ratio": [
+      1.413,
+      1.241,
+      1.132,
+      1.062,
+      1.011,
+      0.971,
+      0.94,
+      0.915,
+      0.897,
+      0.884,
+      0.877,
+      0.872,
+      0.863,
+      0.823,
+      0.57
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    },
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "ratio": [
+      0.948,
+      0.955,
+      0.961,
+      0.966,
+      0.97,
+      0.973,
+      0.975,
+      0.978,
+      0.979
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "soleus": {
+   "group": "calves",
+   "bilateral": false,
+   "pcsa_cm2": 103.25,
+   "f_max_n": 6194.8,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): soleus_r 6194.8 = 6194.8 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "moment_arm_m": [
+      0.0417,
+      0.0436,
+      0.0442,
+      0.0434,
+      0.0414,
+      0.0383,
+      0.0342,
+      0.0294,
+      0.0239
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "beta_deg": [
+      8.2,
+      8.6,
+      8.6,
+      8.5,
+      8.1,
+      7.5,
+      6.7,
+      5.7,
+      4.7
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "ratio": [
+      0.965,
+      0.97,
+      0.973,
+      0.976,
+      0.978,
+      0.979,
+      0.98,
+      0.981,
+      0.981
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "tibialis_anterior": {
+   "group": "dorsiflexors",
+   "bilateral": false,
+   "pcsa_cm2": 20.46,
+   "f_max_n": 1227.5,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): tibant_r 1227.5 = 1227.5 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "moment_arm_m": [
+      -0.0315,
+      -0.035,
+      -0.038,
+      -0.0406,
+      -0.0426,
+      -0.0438,
+      -0.044,
+      -0.0425,
+      -0.0384
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "beta_deg": [
+      -1.2,
+      -8.2,
+      -15.4,
+      -22.9,
+      -30.9,
+      -39.7,
+      -49.4,
+      -60.8,
+      -74.6
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "ankle": {
+     "angle_deg": [
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40
+     ],
+     "ratio": [
+      0.95,
+      0.946,
+      0.941,
+      0.938,
+      0.934,
+      0.931,
+      0.928,
+      0.924,
+      0.918
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "erector_spinae": {
+   "group": "erectors",
+   "bilateral": true,
+   "pcsa_cm2": 80.0,
+   "specific_tension_n_per_cm2": 100.0,
+   "pcsa_source": "척추기립근+다열근 등가 신전근 양측 합 (근사, 원문 미대조)",
+   "pcsa_status": "unverified",
+   "specific_tension_note": "요추 모델 문헌 범위 34~100 N/cm² 의 상한 (고중량 리프팅의 L5/S1 신전 모멘트를 근력으로 설명하기 위함). 초과분은 reserve 로 표시됨.",
+   "moment_arms": {
+    "l5s1": {
+     "angle_deg": [
+      0
+     ],
+     "moment_arm_m": [
+      0.053
+     ],
+     "source": "단일 등가 신전근 모델 5.0~5.3 cm (Chaffin; Gemini 대조 범위 일치)",
+     "status": "partial"
+    }
+   },
+   "line_of_action_deg": {
+    "l5s1": {
+     "angle_deg": [
+      0
+     ],
+     "beta_deg": [
+      0
+     ],
+     "source": "단일 등가근: 디스크 축에 평행",
+     "status": "partial"
+    }
+   }
+  },
+  "rectus_abdominis": {
+   "group": "abdominals",
+   "bilateral": true,
+   "pcsa_cm2": 10.0,
+   "pcsa_source": "근사 (원문 미대조)",
+   "pcsa_status": "unverified",
+   "moment_arms": {
+    "l5s1": {
+     "angle_deg": [
+      0
+     ],
+     "moment_arm_m": [
+      -0.08
+     ],
+     "source": "근사 (원문 미대조)",
+     "status": "unverified"
+    }
+   },
+   "line_of_action_deg": {
+    "l5s1": {
+     "angle_deg": [
+      0
+     ],
+     "beta_deg": [
+      0
+     ],
+     "source": "근사",
+     "status": "unverified"
+    }
+   }
+  },
+  "pectoralis_major": {
+   "group": "pectorals",
+   "bilateral": false,
+   "pcsa_cm2": 13.0,
+   "pcsa_source": "근사 (Holzbaur 2005 / Langenderfer 2004 원문 미대조)",
+   "pcsa_status": "unverified",
+   "moment_arms": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      30,
+      60,
+      90,
+      120
+     ],
+     "moment_arm_m": [
+      0.02,
+      0.03,
+      0.035,
+      0.03,
+      0.02
+     ],
+     "source": "굴곡 모멘트 암 약 70° 부근 최대 경향 (Ackland 2008)",
+     "status": "unverified"
+    },
+    "shoulder_hadd": {
+     "angle_deg": [
+      0
+     ],
+     "moment_arm_m": [
+      0.06
+     ],
+     "source": "수평내전 모멘트 암 근사",
+     "status": "unverified"
+    }
+   },
+   "line_of_action_deg": {
+    "shoulder": {
+     "angle_deg": [
+      0
+     ],
+     "beta_deg": [
+      60
+     ],
+     "source": "근사",
+     "status": "unverified"
+    }
+   }
+  },
+  "anterior_deltoid": {
+   "group": "anterior_deltoid",
+   "bilateral": false,
+   "pcsa_cm2": 8.0,
+   "pcsa_source": "근사 (원문 미대조)",
+   "pcsa_status": "unverified",
+   "moment_arms": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150
+     ],
+     "moment_arm_m": [
+      0.02,
+      0.025,
+      0.025,
+      0.022,
+      0.018,
+      0.015
+     ],
+     "source": "굴곡 모멘트 암 경향 (Ackland 2008)",
+     "status": "unverified"
+    },
+    "shoulder_hadd": {
+     "angle_deg": [
+      0
+     ],
+     "moment_arm_m": [
+      0.03
+     ],
+     "source": "근사",
+     "status": "unverified"
+    }
+   },
+   "line_of_action_deg": {
+    "shoulder": {
+     "angle_deg": [
+      0
+     ],
+     "beta_deg": [
+      20
+     ],
+     "source": "근사",
+     "status": "unverified"
+    }
+   }
+  },
+  "middle_deltoid": {
+   "group": "lateral_deltoid",
+   "bilateral": false,
+   "pcsa_cm2": 10.0,
+   "pcsa_source": "근사 (원문 미대조)",
+   "pcsa_status": "unverified",
+   "moment_arms": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      90,
+      180
+     ],
+     "moment_arm_m": [
+      0.005,
+      0.01,
+      0.01
+     ],
+     "source": "시상면 굴곡 기여 작음 (주 작용은 외전, 2D 측면에서 관측 불가)",
+     "status": "unverified"
+    }
+   },
+   "line_of_action_deg": {
+    "shoulder": {
+     "angle_deg": [
+      0
+     ],
+     "beta_deg": [
+      10
+     ],
+     "source": "근사",
+     "status": "unverified"
+    }
+   }
+  },
+  "latissimus_dorsi": {
+   "group": "lats",
+   "bilateral": false,
+   "pcsa_cm2": 12.0,
+   "pcsa_source": "근사 (원문 미대조)",
+   "pcsa_status": "unverified",
+   "moment_arms": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      90,
+      150
+     ],
+     "moment_arm_m": [
+      -0.03,
+      -0.035,
+      -0.03
+     ],
+     "source": "어깨 신전 모멘트 암 근사",
+     "status": "unverified"
+    }
+   },
+   "line_of_action_deg": {
+    "shoulder": {
+     "angle_deg": [
+      0
+     ],
+     "beta_deg": [
+      -60
+     ],
+     "source": "근사",
+     "status": "unverified"
+    }
+   }
+  },
+  "triceps": {
+   "group": "triceps",
+   "bilateral": false,
+   "pcsa_cm2": 34.12,
+   "f_max_n": 2047.1,
+   "pcsa_source": "Holzbaur et al. 2005 (OpenSim arm26.osim): TRIlong 798.5 + TRIlat 624.3 + TRImed 624.3 = 2047.1 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150
+     ],
+     "moment_arm_m": [
+      -0.0146,
+      -0.0146,
+      -0.0142,
+      -0.0135,
+      -0.0125,
+      -0.011,
+      -0.0095,
+      -0.0086,
+      -0.0078,
+      -0.0067,
+      -0.0052,
+      -0.0015,
+      0.0041,
+      0.0038,
+      0.0031,
+      0.0072
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    },
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "moment_arm_m": [
+      0.0201,
+      0.0232,
+      0.0241,
+      0.0241,
+      0.0235,
+      0.0225,
+      0.0212,
+      0.0197,
+      0.0198,
+      0.0199,
+      0.02,
+      0.0199,
+      0.0197,
+      0.0194
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "beta_deg": [
+      -7.8,
+      9.3,
+      21.7,
+      31.5,
+      39.9,
+      47.4,
+      54.4,
+      60.9,
+      60.5,
+      59.7,
+      59.4,
+      59.6,
+      60.2,
+      61.2
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "ratio": [
+      0.991,
+      0.994,
+      0.996,
+      0.997,
+      0.998,
+      0.998,
+      0.998,
+      0.998,
+      0.998,
+      0.998,
+      0.998,
+      0.999,
+      0.999,
+      1.0
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "biceps": {
+   "group": "elbow_flexors",
+   "bilateral": false,
+   "pcsa_cm2": 17.67,
+   "f_max_n": 1059.9,
+   "pcsa_source": "Holzbaur et al. 2005 (OpenSim arm26.osim): BIClong 624.3 + BICshort 435.6 = 1059.9 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150
+     ],
+     "moment_arm_m": [
+      0.0158,
+      0.0114,
+      0.0069,
+      0.0027,
+      -0.0018,
+      -0.0047,
+      -0.0075,
+      -0.0104,
+      -0.0134,
+      -0.016,
+      -0.0178,
+      -0.019,
+      -0.0193,
+      -0.019,
+      -0.0181,
+      -0.0168
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    },
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "moment_arm_m": [
+      -0.0094,
+      -0.0153,
+      -0.021,
+      -0.0265,
+      -0.0316,
+      -0.0363,
+      -0.0405,
+      -0.0441,
+      -0.0469,
+      -0.0488,
+      -0.0494,
+      -0.0485,
+      -0.0456,
+      -0.0403
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150
+     ],
+     "beta_deg": [
+      -69.0,
+      -68.8,
+      -70.2,
+      -75.7,
+      -48.8,
+      -48.8,
+      -48.8,
+      -49.5,
+      -51.7,
+      -57.2,
+      -73.9,
+      -86.3,
+      -100.7,
+      -109.7,
+      -112.9,
+      -112.2
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    },
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "beta_deg": [
+      3.0,
+      10.1,
+      17.3,
+      24.5,
+      31.9,
+      39.4,
+      47.1,
+      55.0,
+      63.4,
+      72.2,
+      81.6,
+      91.9,
+      103.2,
+      115.8
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "shoulder": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150
+     ],
+     "ratio": [
+      0.938,
+      1.5,
+      1.098,
+      1.069,
+      1.063,
+      1.07,
+      1.094,
+      1.186,
+      0.743,
+      0.877,
+      0.931,
+      0.953,
+      0.962,
+      0.966,
+      0.966,
+      0.963
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    },
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "ratio": [
+      0.922,
+      0.95,
+      0.963,
+      0.97,
+      0.974,
+      0.977,
+      0.979,
+      0.98,
+      0.981,
+      0.981,
+      0.98,
+      0.979,
+      0.977,
+      0.973
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "brachialis": {
+   "group": "elbow_flexors",
+   "bilateral": false,
+   "pcsa_cm2": 16.45,
+   "f_max_n": 987.3,
+   "pcsa_source": "Holzbaur et al. 2005 (OpenSim arm26.osim): BRA 987.3 = 987.3 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "moment_arm_m": [
+      -0.0153,
+      -0.0144,
+      -0.0137,
+      -0.0131,
+      -0.0126,
+      -0.0139,
+      -0.0167,
+      -0.0191,
+      -0.0212,
+      -0.0227,
+      -0.0237,
+      -0.024,
+      -0.0235,
+      -0.0223
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "beta_deg": [
+      47.0,
+      44.6,
+      42.5,
+      40.7,
+      39.4,
+      43.3,
+      51.8,
+      60.5,
+      69.3,
+      78.4,
+      87.8,
+      97.4,
+      107.5,
+      117.9
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "elbow": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130
+     ],
+     "ratio": [
+      0.995,
+      0.994,
+      0.993,
+      0.992,
+      0.991,
+      0.992,
+      0.994,
+      0.995,
+      0.996,
+      0.997,
+      0.998,
+      0.999,
+      1.0,
+      1.002
+     ],
+     "source": "Holzbaur et al. 2005 (OpenSim arm26.osim): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "biceps_femoris_short": {
+   "group": "hamstrings",
+   "bilateral": false,
+   "pcsa_cm2": 9.29,
+   "f_max_n": 557.1,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): bfsh_r 557.1 = 557.1 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "moment_arm_m": [
+      -0.0224,
+      -0.0205,
+      -0.0198,
+      -0.0201,
+      -0.0212,
+      -0.0227,
+      -0.0244,
+      -0.0258,
+      -0.0268,
+      -0.0268,
+      -0.025,
+      -0.0213,
+      -0.0159,
+      -0.0089,
+      -0.0008
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "beta_deg": [
+      7.2,
+      -2.2,
+      -11.7,
+      -21.2,
+      -30.7,
+      -40.3,
+      -49.9,
+      -59.6,
+      -69.4,
+      -79.6,
+      -90.3,
+      -101.6,
+      -113.5,
+      -126.2,
+      -139.5
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "knee": {
+     "angle_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140
+     ],
+     "ratio": [
+      1.354,
+      1.028,
+      0.854,
+      0.768,
+      0.735,
+      0.731,
+      0.744,
+      0.766,
+      0.791,
+      0.819,
+      0.851,
+      0.9,
+      1.016,
+      1.5,
+      0.5
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  },
+  "adductor_longus_brevis": {
+   "group": "adductors",
+   "bilateral": false,
+   "pcsa_cm2": 25.71,
+   "f_max_n": 1542.6,
+   "pcsa_source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): addlong_r 916.8 + addbrev_r 625.8 = 1542.6 N ÷ 60 N/cm² (등가 PCSA)",
+   "pcsa_status": "model",
+   "moment_arms": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "moment_arm_m": [
+      -0.04,
+      -0.0413,
+      -0.0413,
+      -0.0399,
+      -0.0371,
+      -0.0328,
+      -0.027,
+      -0.0198,
+      -0.0116,
+      -0.0028,
+      0.0062,
+      0.0148,
+      0.0225,
+      0.029,
+      0.0342
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) computeMomentArm, Fmax 가중 평균, 다른 관절 0°",
+     "status": "model"
+    }
+   },
+   "line_of_action_deg": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "beta_deg": [
+      13.0,
+      13.5,
+      13.6,
+      13.1,
+      12.1,
+      10.5,
+      8.2,
+      5.4,
+      2.1,
+      -1.4,
+      -4.9,
+      -8.1,
+      -10.9,
+      -13.2,
+      -14.9
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열) 경로점: 관절을 가로지르는 구간의 방향 (시상면 투영)",
+     "status": "model"
+    }
+   },
+   "transmission": {
+    "hip": {
+     "angle_deg": [
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120
+     ],
+     "ratio": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "source": "LaiUhlrich2022.osim (OpenCap 기본 모델, Rajagopal 2016 계열): |computeMomentArm| / |가로지르는 구간의 관절 중심 모멘트 암|, 0.5~1.5 로 제한",
+     "status": "model"
+    }
+   }
+  }
+ },
+ "reference_limits": {
+  "l5s1_compression_action_limit_n": {
+   "value": 3400,
+   "source": "NIOSH (1981) Action Limit; Waters et al. (1993) 개정식의 설계 기준"
+  },
+  "l5s1_compression_max_permissible_n": {
+   "value": 6400,
+   "source": "NIOSH (1981) Maximum Permissible Limit"
+  },
+  "l5s1_shear_occasional_n": {
+   "value": 1000,
+   "source": "Gallagher & Marras (2012) Clin Biomech 27(10):973-978, 간헐적(≤100회/일)"
+  },
+  "l5s1_shear_repetitive_n": {
+   "value": 700,
+   "source": "Gallagher & Marras (2012), 반복(100~1000회/일)"
+  },
+  "_note": "참고선 표시용. 판정 기준으로 쓰지 않는다."
+ },
+ "_derived_from_osim": {
+  "models": {
+   "LaiUhlrich2022.osim": "https://github.com/opencap-org/opencap-core/blob/main/opensimPipeline/Models/LaiUhlrich2022.osim",
+   "arm26.osim": "https://github.com/opensim-org/opensim-models/blob/master/Models/Arm26/arm26.osim"
+  },
+  "tool": "tools/derive_anatomy_from_osim.py",
+  "specific_tension_n_per_cm2": 60.0,
+  "coordinate_sign_checks": {
+   "hip_flexion_r + = 굴곡": true,
+   "knee_angle_r + = 굴곡": true,
+   "ankle_angle_r + = 배측굴곡": true,
+   "lumbar_extension + = 신전": true,
+   "arm_flex_r + = 굴곡": true,
+   "elbow_flex_r + = 굴곡": true,
+   "arm26 r_shoulder_elev + = 굴곡": true,
+   "arm26 r_elbow_flex + = 굴곡": true
+  }
+ }
+}

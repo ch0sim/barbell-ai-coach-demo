@@ -1,0 +1,273 @@
+{
+ "squat100": {
+  "reserve": {
+   "ankle": 0.0,
+   "knee": 0.043,
+   "hip": 0.053,
+   "l5s1": 0.022
+  },
+  "ankle": {
+   "M": 81.0,
+   "C": 3749.0,
+   "S": -330.0
+  },
+  "knee": {
+   "M": 173.0,
+   "C": 8256.0,
+   "S": -4262.0
+  },
+  "hip": {
+   "M": 275.0,
+   "C": 8909.0,
+   "S": 1143.0
+  },
+  "l5s1": {
+   "M": 452.0,
+   "C": 12134.0,
+   "S": -453.0
+  },
+  "groups": {
+   "quadriceps": 21.7,
+   "glutes": 9.5,
+   "hamstrings": 16.2,
+   "adductors": 8.2,
+   "hip_flexors": 0.2,
+   "calves": 22.8,
+   "dorsiflexors": 0.0,
+   "erectors": 21.5,
+   "abdominals": 0.0
+  },
+  "roles": {
+   "target": 21.7,
+   "synergist": 40.5,
+   "compensator": 37.7,
+   "antagonist": 0.2
+  },
+  "peak_act": {
+   "vasti": 1.0,
+   "rectus_femoris": 0.0,
+   "gluteus_maximus": 1.0,
+   "hamstrings": 0.4,
+   "adductor_magnus": 1.0,
+   "iliopsoas": 0.02,
+   "gastrocnemius": 0.23,
+   "soleus": 0.46,
+   "tibialis_anterior": 0.0,
+   "erector_spinae": 1.0,
+   "rectus_abdominis": 0.0,
+   "biceps_femoris_short": 0.02,
+   "adductor_longus_brevis": 1.0
+  }
+ },
+ "deadlift140": {
+  "reserve": {
+   "ankle": 0.0,
+   "knee": 0.0,
+   "hip": 0.009,
+   "l5s1": 0.169,
+   "shoulder": 0.001,
+   "elbow": 0.001
+  },
+  "ankle": {
+   "M": 88.0,
+   "C": 3585.0,
+   "S": -89.0
+  },
+  "knee": {
+   "M": 74.0,
+   "C": 8711.0,
+   "S": -4472.0
+  },
+  "hip": {
+   "M": 362.0,
+   "C": 11878.0,
+   "S": 899.0
+  },
+  "l5s1": {
+   "M": 602.0,
+   "C": 12273.0,
+   "S": -500.0
+  },
+  "shoulder": {
+   "M": 16.0,
+   "C": -313.0,
+   "S": -246.0
+  },
+  "elbow": {
+   "M": 8.0,
+   "C": -158.0,
+   "S": 116.0
+  },
+  "groups": {
+   "quadriceps": 19.9,
+   "glutes": 10.1,
+   "hamstrings": 27.5,
+   "adductors": 8.0,
+   "hip_flexors": 0.0,
+   "calves": 11.6,
+   "dorsiflexors": 0.0,
+   "erectors": 22.0,
+   "abdominals": 0.0,
+   "pectorals": 0.1,
+   "anterior_deltoid": 0.0,
+   "lateral_deltoid": 0.0,
+   "lats": 0.2,
+   "triceps": 0.4,
+   "elbow_flexors": 0.1
+  },
+  "roles": {
+   "synergist": 39.7,
+   "target": 37.7,
+   "antagonist": 0.0,
+   "compensator": 22.0,
+   "other": 0.6
+  },
+  "peak_act": {
+   "vasti": 0.84,
+   "rectus_femoris": 0.0,
+   "gluteus_maximus": 1.0,
+   "hamstrings": 1.0,
+   "adductor_magnus": 1.0,
+   "iliopsoas": 0.04,
+   "gastrocnemius": 0.29,
+   "soleus": 0.39,
+   "tibialis_anterior": 0.0,
+   "erector_spinae": 1.0,
+   "rectus_abdominis": 0.0,
+   "pectoralis_major": 0.11,
+   "anterior_deltoid": 0.08,
+   "middle_deltoid": 0.03,
+   "latissimus_dorsi": 0.4,
+   "triceps": 0.2,
+   "biceps": 0.16,
+   "brachialis": 0.18,
+   "biceps_femoris_short": 0.02,
+   "adductor_longus_brevis": 1.0
+  }
+ },
+ "bench60": {
+  "reserve": {
+   "shoulder": 0.001,
+   "elbow": 0.001
+  },
+  "shoulder": {
+   "M": 91.0,
+   "C": 1844.0,
+   "S": -2060.0
+  },
+  "elbow": {
+   "M": 13.0,
+   "C": 3366.0,
+   "S": 590.0
+  },
+  "groups": {
+   "pectorals": 16.6,
+   "anterior_deltoid": 55.1,
+   "lateral_deltoid": 1.7,
+   "lats": 0.2,
+   "triceps": 12.5,
+   "elbow_flexors": 13.8
+  },
+  "roles": {
+   "target": 16.6,
+   "synergist": 67.6,
+   "other": 1.7,
+   "antagonist": 14.0
+  },
+  "peak_act": {
+   "pectoralis_major": 1.0,
+   "anterior_deltoid": 0.83,
+   "middle_deltoid": 0.17,
+   "latissimus_dorsi": 0.49,
+   "triceps": 0.7,
+   "biceps": 1.0,
+   "brachialis": 0.71
+  }
+ },
+ "ohp40": {
+  "reserve": {
+   "ankle": 0.0,
+   "knee": 0.0,
+   "hip": 0.0,
+   "l5s1": 0.0,
+   "shoulder": 0.034,
+   "elbow": 0.003
+  },
+  "ankle": {
+   "M": 58.0,
+   "C": 1912.0,
+   "S": 27.0
+  },
+  "knee": {
+   "M": 66.0,
+   "C": 3321.0,
+   "S": 747.0
+  },
+  "hip": {
+   "M": 72.0,
+   "C": 1970.0,
+   "S": -153.0
+  },
+  "l5s1": {
+   "M": 146.0,
+   "C": 4737.0,
+   "S": -587.0
+  },
+  "shoulder": {
+   "M": 74.0,
+   "C": 1999.0,
+   "S": 552.0
+  },
+  "elbow": {
+   "M": 6.0,
+   "C": 389.0,
+   "S": 295.0
+  },
+  "groups": {
+   "quadriceps": 0.2,
+   "glutes": 4.0,
+   "hamstrings": 26.4,
+   "adductors": 0.2,
+   "hip_flexors": 0.2,
+   "calves": 27.1,
+   "dorsiflexors": 0.0,
+   "erectors": 19.6,
+   "abdominals": 0.4,
+   "pectorals": 0.0,
+   "anterior_deltoid": 12.1,
+   "lateral_deltoid": 8.1,
+   "lats": 0.0,
+   "triceps": 1.0,
+   "elbow_flexors": 0.6
+  },
+  "roles": {
+   "other": 58.5,
+   "compensator": 19.6,
+   "synergist": 1.0,
+   "target": 20.2,
+   "antagonist": 0.6
+  },
+  "peak_act": {
+   "vasti": 0.0,
+   "rectus_femoris": 0.04,
+   "gluteus_maximus": 0.08,
+   "hamstrings": 0.3,
+   "adductor_magnus": 0.01,
+   "iliopsoas": 0.06,
+   "gastrocnemius": 0.23,
+   "soleus": 0.04,
+   "tibialis_anterior": 0.0,
+   "erector_spinae": 0.36,
+   "rectus_abdominis": 0.22,
+   "pectoralis_major": 0.05,
+   "anterior_deltoid": 1.0,
+   "middle_deltoid": 1.0,
+   "latissimus_dorsi": 0.04,
+   "triceps": 0.13,
+   "biceps": 0.05,
+   "brachialis": 0.28,
+   "biceps_femoris_short": 0.02,
+   "adductor_longus_brevis": 0.05
+  }
+ }
+}

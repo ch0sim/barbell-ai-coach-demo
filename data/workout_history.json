@@ -1,0 +1,65 @@
+[
+  {
+    "id": "750ccab123",
+    "timestamp": "2026-11-30T12:04:54",
+    "date_label": "2026-11-30 12:04",
+    "exercise": "squat",
+    "exercise_name": "백 스쿼트",
+    "load_kg": 95.0,
+    "body_mass_kg": 75.0,
+    "height_cm": 175.0,
+    "memo": "AI 코치 데모 (합성 영상)",
+    "reps": 3,
+    "side_view_score": 98.1,
+    "by_role_pct": {
+      "target": 20.7,
+      "synergist": 37.1,
+      "compensator": 42.0,
+      "antagonist": 0.1
+    },
+    "by_group_pct": {
+      "quadriceps": 20.7,
+      "glutes": 9.5,
+      "hamstrings": 20.0,
+      "adductors": 7.8,
+      "calves": 19.7,
+      "erectors": 22.0
+    },
+    "key_joint_compression_n": {
+      "knee": 7248.5,
+      "hip": 10563.5,
+      "l5s1": 11997.7
+    },
+    "form_check": [
+      {
+        "key": "depth",
+        "title": "스쿼트 깊이",
+        "status": "info",
+        "value": "가장 얕은 반복은 패러렐보다 14.2 cm 위였어요 (하프 스쿼트 깊이).",
+        "tip": "깊이가 얕으면 앞허벅지 위주가 됩니다. 목표에 맞게 깊이를 정해 보세요."
+      },
+      {
+        "key": "bar_path",
+        "title": "바 경로",
+        "status": "check",
+        "value": "바가 발 중앙보다 최대 7.0 cm 앞(발끝 쪽)로 벗어났어요.",
+        "tip": "바가 발 중앙에서 멀어질수록 허리·무릎이 버텨야 하는 힘이 커집니다. 바를 몸 가까이 붙여 보세요."
+      },
+      {
+        "key": "lean_drift",
+        "title": "후반 자세 변화",
+        "status": "check",
+        "value": "마지막 반복에서 상체가 첫 반복보다 8.3° 더 숙여졌어요.",
+        "tip": "세트 후반에 상체가 무너지면 허리 부담이 커집니다. 중량을 조금 줄이거나 반복 수를 줄여 보세요."
+      },
+      {
+        "key": "tempo",
+        "title": "올리는 속도",
+        "status": "info",
+        "value": "올리는 시간이 1.83초 → 1.17초로 36% 짧아졌어요.",
+        "tip": "첫 반복을 천천히 시작했거나 영상 앞부분 준비 동작이 포함됐을 수 있어요. 아직 여유가 있는 중량입니다."
+      }
+    ],
+    "quality_level": "ok"
+  }
+]

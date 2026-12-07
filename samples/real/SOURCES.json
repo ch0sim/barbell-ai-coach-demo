@@ -1,0 +1,156 @@
+{
+ "commons_deadlift_demo.webm": {
+  "exercise": "deadlift",
+  "commons_title": "File:Deadlift - exercise demonstration video.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Deadlift_-_exercise_demonstration_video.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3ADeadlift_-_exercise_demonstration_video.webm",
+  "license": "CC BY 3.0",
+  "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@FitnessScapeFitness\">FitnessScape</a>",
+  "size_mb": 0.45,
+  "resolution": "1280x720",
+  "note": "",
+  "expected": {
+   "side_view": false
+  },
+  "camera": "뒤-사선 약 30~45°"
+ },
+ "commons_bench_demo.webm": {
+  "exercise": "bench",
+  "commons_title": "File:Bench press - exercise demonstration video.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Bench_press_-_exercise_demonstration_video.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABench_press_-_exercise_demonstration_video.webm",
+  "license": "CC BY 3.0",
+  "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@FitnessScapeFitness\">FitnessScape</a>",
+  "size_mb": 0.39,
+  "resolution": "1280x720",
+  "note": "",
+  "expected": {
+   "side_view": false
+  },
+  "camera": "앞-사선 약 45~60°"
+ },
+ "commons_row_demo.webm": {
+  "exercise": "row",
+  "commons_title": "File:Bent-over row - exercise demonstration video.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bent-over_row_-_exercise_demonstration_video.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABent-over_row_-_exercise_demonstration_video.webm",
+  "license": "CC BY 3.0",
+  "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@FitnessScapeFitness\">FitnessScape</a>",
+  "size_mb": 0.38,
+  "resolution": "1280x720",
+  "note": "",
+  "expected": {
+   "side_view": false
+  },
+  "camera": "앞-사선"
+ },
+ "commons_ohp_demo.webm": {
+  "exercise": "ohp",
+  "commons_title": "File:Shoulder press - exercise demonstration video.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Shoulder_press_-_exercise_demonstration_video.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3AShoulder_press_-_exercise_demonstration_video.webm",
+  "license": "CC BY 3.0",
+  "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@FitnessScapeFitness\">FitnessScape</a>",
+  "size_mb": 0.46,
+  "resolution": "1280x720",
+  "note": "",
+  "expected": {
+   "side_view": false
+  },
+  "camera": "뒤-사선 약 30~45°"
+ },
+ "commons_squat_demo.webm": {
+  "exercise": "squat",
+  "commons_title": "File:Barbell back squat exercise demonstration.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Barbell_back_squat_exercise_demonstration.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABarbell_back_squat_exercise_demonstration.webm",
+  "license": "CC BY-SA 4.0",
+  "artist_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://ymove.app/exercise-api\">Your Move</a>",
+  "size_mb": 1.11,
+  "resolution": "720x1280",
+  "note": "세로 영상",
+  "expected": {
+   "side_view": false
+  },
+  "camera": "앞-사선 약 30~45°, 세로 영상"
+ },
+ "commons_deadlift_pesomuerto.webm": {
+  "exercise": "deadlift",
+  "commons_title": "File:PesoMuerto.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/PesoMuerto.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3APesoMuerto.webm",
+  "license": "CC BY-SA 3.0",
+  "artist_html": "<p><a href=\"//commons.wikimedia.org/w/index.php?title=User:Mariabeato4&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mariabeato4 (page does not exist)\">Mariabeato4</a>\nObra derivada de/ Derivate Work \n</p><p><a rel=\"nofollow\" class=\"external text\" href=\"https://free3d.com/3d-model/rigged-male-human-442626.html\">aaravanimates 2019</a> \n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://archive3d.net/?a=download&amp;id=63f16abf\">Sandeep 2023</a>",
+  "size_mb": 0.79,
+  "resolution": "853x480",
+  "note": "",
+  "expected": {},
+  "camera": "3D 애니메이션 인체, 약간 사선"
+ },
+ "commons_ohp_gym.webm": {
+  "exercise": "ohp",
+  "commons_title": "File:Muscle Strengthening at the Gym - Overhead Press.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Muscle_Strengthening_at_the_Gym_-_Overhead_Press.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3AMuscle_Strengthening_at_the_Gym_-_Overhead_Press.webm",
+  "license": "Public domain",
+  "artist_html": "Centers for Disease Control and Prevention",
+  "size_mb": 3.5,
+  "resolution": "320x240",
+  "note": "저해상도 320x240",
+  "expected": {
+   "side_view": false
+  },
+  "skip": "머신 숄더프레스(바벨 아님)"
+ },
+ "commons_bench_goldenberg.webm": {
+  "exercise": "bench",
+  "commons_title": "File:Goldenberg bench press world record 156kg 2020.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Goldenberg_bench_press_world_record_156kg_2020.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File%3AGoldenberg_bench_press_world_record_156kg_2020.webm",
+  "license": "CC BY-SA 4.0",
+  "artist_html": "Yakiv Goldenberg (copyright holder)",
+  "size_mb": 16.97,
+  "resolution": "1280x720",
+  "note": "대회 영상",
+  "expected": {
+   "side_view": false
+  },
+  "skip": "대회 중계 영상: 장면 전환·클로즈업이 많아 단일 고정 카메라 조건이 아님"
+ },
+ "pixabay_bench_66999.mp4": {
+  "exercise": "bench",
+  "url": "https://cdn.pixabay.com/video/2021/03/05/66999-521238821_small.mp4",
+  "page": "https://pixabay.com/videos/crossfit-gym-workout-training-66999/",
+  "license": "Pixabay Content License",
+  "size_mb": 3.7,
+  "camera": "거의 측면(머리 쪽 약간 사선), 원판이 거의 원",
+  "expected": {
+   "side_view": true,
+   "reps_approx": 12
+  }
+ },
+ "pixabay_row_30417.mp4": {
+  "exercise": "row",
+  "url": "https://cdn.pixabay.com/video/2019/12/20/30417-381526052_small.mp4",
+  "page": "https://pixabay.com/videos/training-crossfit-fitness-sport-30417/",
+  "license": "Pixabay Content License",
+  "size_mb": 2.07,
+  "camera": "앞-사선, 벤트오버 바벨",
+  "expected": {
+   "side_view": false
+  }
+ },
+ "pixabay_row_67000.mp4": {
+  "exercise": "row",
+  "url": "https://cdn.pixabay.com/video/2021/03/05/67000-521238829_small.mp4",
+  "page": "https://pixabay.com/videos/crossfit-gym-workout-training-67000/",
+  "license": "Pixabay Content License",
+  "size_mb": 4.54,
+  "camera": "거의 측면(약간 뒤쪽), 원판이 거의 원으로 보임",
+  "expected": {
+   "side_view": true,
+   "reps_approx": 13
+  },
+  "note": "처음에 데드리프트로 잘못 분류 - 실제는 벤트오버 바벨로우"
+ }
+}

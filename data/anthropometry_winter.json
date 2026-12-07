@@ -1,0 +1,22 @@
+{
+  "_doc": "분절 관성 매개변수. mass_frac = 체중 대비 질량비, com_frac = 근위 끝점에서 COM까지 길이비, rog_frac = COM 기준 회전반경 / 분절 길이 (null = 표에 없음 → 질점 근사).",
+  "_source": "Winter DA (2009) Biomechanics and Motor Control of Human Movement, 4th ed., Table 4.1",
+  "_verification": "2026-11-29 Gemini 웹 대조: 아래 값 전부 일치 확인",
+  "segments": {
+    "hand":        {"mass_frac": 0.006,  "com_frac": 0.506, "rog_frac": 0.297, "proximal": "wrist",     "distal": "knuckle_II"},
+    "forearm":     {"mass_frac": 0.016,  "com_frac": 0.430, "rog_frac": 0.303, "proximal": "elbow",     "distal": "wrist"},
+    "upper_arm":   {"mass_frac": 0.028,  "com_frac": 0.436, "rog_frac": 0.322, "proximal": "shoulder",  "distal": "elbow"},
+    "foot":        {"mass_frac": 0.0145, "com_frac": 0.50,  "rog_frac": 0.475, "proximal": "ankle",     "distal": "toe"},
+    "shank":       {"mass_frac": 0.0465, "com_frac": 0.433, "rog_frac": 0.302, "proximal": "knee",      "distal": "ankle"},
+    "thigh":       {"mass_frac": 0.100,  "com_frac": 0.433, "rog_frac": 0.323, "proximal": "hip",       "distal": "knee"},
+    "head_neck":   {"mass_frac": 0.081,  "com_frac": 1.000, "rog_frac": 0.495, "proximal": "C7T1",      "distal": "ear"},
+    "thorax_abdomen": {"mass_frac": 0.355, "com_frac": 0.63, "rog_frac": null, "proximal": "C7T1",      "distal": "L4L5"},
+    "pelvis":      {"mass_frac": 0.142,  "com_frac": 0.105, "rog_frac": null,  "proximal": "L4L5",      "distal": "greater_trochanter"}
+  },
+  "model_mapping_notes": [
+    "C7-T1 은 2D 키포인트로 직접 보이지 않으므로 어깨(견관절) 키포인트로 근사한다.",
+    "Winter 의 복부/골반 경계는 L4-L5 이다. 이 모델은 L5/S1 관절을 그 경계의 대용으로 쓴다.",
+    "thorax_abdomen, pelvis 는 Winter 표에 회전반경이 없어 질점(회전 관성 0)으로 근사한다.",
+    "머리·목 COM 은 com_frac=1.000 (귀 위치) → 귀 키포인트에 둔다."
+  ]
+}

@@ -1,0 +1,574 @@
+{
+ "commons_deadlift_demo.webm": {
+  "file": "commons_deadlift_demo.webm",
+  "exercise": "deadlift",
+  "license": "CC BY 3.0",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 7.6,
+  "frames": 222,
+  "side_view_score": 29.97698529912234,
+  "yaw_deg": 31.510356615394947,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.048841841299103496,
+  "keypoint_conf": 0.9400436186038696,
+  "reps": 2,
+  "reserve_max": 69.2,
+  "quality_badge": "촬영 각도 주의",
+  "movers": [
+   [
+    "종아리",
+    23.7
+   ],
+   [
+    "뒤허벅지(햄스트링)",
+    23.3
+   ],
+   [
+    "엉덩이(둔근)",
+    14.7
+   ],
+   [
+    "허벅지 안쪽(내전근)",
+    8.4
+   ]
+  ],
+  "form": [
+   [
+    "바 경로",
+    "check"
+   ],
+   [
+    "후반 자세 변화",
+    "good"
+   ],
+   [
+    "올리는 속도",
+    "good"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 32° 벗어남: 2D 시상면 가정이 크게 어긋납니다. 정측면 90°에서 재촬영을 권장합니다.",
+   "원판 스케일과 신장 스케일이 11% 다릅니다(원판 지름 입력값·검출 확인 필요)."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ },
+ "commons_bench_demo.webm": {
+  "file": "commons_bench_demo.webm",
+  "exercise": "bench",
+  "license": "CC BY 3.0",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 5.5,
+  "frames": 213,
+  "side_view_score": 0.0,
+  "yaw_deg": 55.034853605988644,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.10761598043474177,
+  "keypoint_conf": 0.9093440457688811,
+  "reps": 2,
+  "reserve_max": 66.5,
+  "quality_badge": "촬영 각도 주의",
+  "movers": [
+   [
+    "팔 뒤(삼두근)",
+    33.3
+   ],
+   [
+    "가슴(대흉근)",
+    30.4
+   ],
+   [
+    "앞어깨(전면삼각근)",
+    11.6
+   ],
+   [
+    "등(광배근)",
+    10.0
+   ]
+  ],
+  "form": [
+   [
+    "최저점 전완 각도",
+    "good"
+   ],
+   [
+    "올리는 속도",
+    "info"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 55° 벗어남: 2D 시상면 가정이 크게 어긋납니다. 정측면 90°에서 재촬영을 권장합니다."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ },
+ "commons_row_demo.webm": {
+  "file": "commons_row_demo.webm",
+  "exercise": "row",
+  "license": "CC BY 3.0",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 5.5,
+  "frames": 154,
+  "side_view_score": 14.512445903634708,
+  "yaw_deg": 38.46939934336438,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.06252001413863029,
+  "keypoint_conf": 0.978122131120075,
+  "reps": 4,
+  "reserve_max": 64.2,
+  "quality_badge": "촬영 각도 주의",
+  "movers": [
+   [
+    "팔 앞(이두·상완근)",
+    20.9
+   ],
+   [
+    "종아리",
+    14.6
+   ],
+   [
+    "뒤허벅지(햄스트링)",
+    9.6
+   ],
+   [
+    "앞어깨(전면삼각근)",
+    9.3
+   ]
+  ],
+  "form": [
+   [
+    "상체 반동",
+    "good"
+   ],
+   [
+    "올리는 속도",
+    "info"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 38° 벗어남: 2D 시상면 가정이 크게 어긋납니다. 정측면 90°에서 재촬영을 권장합니다."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ },
+ "commons_ohp_demo.webm": {
+  "file": "commons_ohp_demo.webm",
+  "exercise": "ohp",
+  "license": "CC BY 3.0",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 6.3,
+  "frames": 207,
+  "side_view_score": 34.178618273701645,
+  "yaw_deg": 29.619621776834258,
+  "tier": "D",
+  "calibration": "height",
+  "calib_conf": 0.5178338740499699,
+  "keypoint_conf": 0.6472923425624624,
+  "reps": 2,
+  "reserve_max": 52.7,
+  "quality_badge": "촬영 각도 주의",
+  "movers": [
+   [
+    "등(광배근)",
+    26.9
+   ],
+   [
+    "정강이 앞",
+    26.4
+   ],
+   [
+    "팔 앞(이두·상완근)",
+    12.8
+   ],
+   [
+    "앞허벅지(대퇴사두근)",
+    11.1
+   ]
+  ],
+  "form": [
+   [
+    "허리 젖힘",
+    "good"
+   ],
+   [
+    "바 경로",
+    "check"
+   ],
+   [
+    "올리는 속도",
+    "check"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 30° 벗어남: 2D 시상면 가정이 크게 어긋납니다. 정측면 90°에서 재촬영을 권장합니다.",
+   "키포인트 장기 결측 828 프레임-랜드마크: 해당 구간 계산 신뢰도가 낮습니다.",
+   "원판을 충분히 검출하지 못해 신장 기반 스케일과 관절 기반 바 위치 추정을 사용합니다."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ },
+ "commons_squat_demo.webm": {
+  "file": "commons_squat_demo.webm",
+  "exercise": "squat",
+  "license": "CC BY-SA 4.0",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 8.4,
+  "frames": 350,
+  "side_view_score": 46.15605300192455,
+  "yaw_deg": 24.229776149133954,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.07381265651124316,
+  "keypoint_conf": 0.9753408648456846,
+  "reps": 4,
+  "reserve_max": 6.1,
+  "quality_badge": "촬영 각도 주의",
+  "movers": [
+   [
+    "앞허벅지(대퇴사두근)",
+    50.1
+   ],
+   [
+    "엉덩이(둔근)",
+    21.1
+   ],
+   [
+    "허벅지 안쪽(내전근)",
+    10.4
+   ],
+   [
+    "종아리",
+    9.9
+   ]
+  ],
+  "form": [
+   [
+    "스쿼트 깊이",
+    "good"
+   ],
+   [
+    "바 경로",
+    "check"
+   ],
+   [
+    "후반 자세 변화",
+    "good"
+   ],
+   [
+    "올리는 속도",
+    "good"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 24° 벗어남: 2D 시상면 가정이 크게 어긋납니다. 정측면 90°에서 재촬영을 권장합니다.",
+   "원판 스케일과 신장 스케일이 17% 다릅니다(원판 지름 입력값·검출 확인 필요)."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ },
+ "commons_deadlift_pesomuerto.webm": {
+  "file": "commons_deadlift_pesomuerto.webm",
+  "exercise": "deadlift",
+  "license": "CC BY-SA 3.0",
+  "expected": {},
+  "status": "ok",
+  "seconds": 15.6,
+  "frames": 760,
+  "side_view_score": 80.77956771822993,
+  "yaw_deg": 8.649194526796533,
+  "tier": "D",
+  "calibration": "height",
+  "calib_conf": 0.5164402985510074,
+  "keypoint_conf": 0.6455503731887592,
+  "reps": 1,
+  "reserve_max": 25.2,
+  "quality_badge": "참고용 (고중량·모델 한계)",
+  "movers": [
+   [
+    "종아리",
+    32.0
+   ],
+   [
+    "뒤허벅지(햄스트링)",
+    20.0
+   ],
+   [
+    "앞허벅지(대퇴사두근)",
+    14.4
+   ],
+   [
+    "엉덩이(둔근)",
+    11.9
+   ]
+  ],
+  "form": [
+   [
+    "바 경로",
+    "check"
+   ]
+  ],
+  "warnings": [
+   "키포인트 장기 결측 2040 프레임-랜드마크: 해당 구간 계산 신뢰도가 낮습니다.",
+   "원판을 충분히 검출하지 못해 신장 기반 스케일과 관절 기반 바 위치 추정을 사용합니다."
+  ],
+  "checks": {}
+ },
+ "commons_ohp_gym.webm": {
+  "file": "commons_ohp_gym.webm",
+  "status": "skipped: 머신 숄더프레스(바벨 아님)"
+ },
+ "commons_bench_goldenberg.webm": {
+  "file": "commons_bench_goldenberg.webm",
+  "status": "skipped: 대회 중계 영상: 장면 전환·클로즈업이 많아 단일 고정 카메라 조건이 아님"
+ },
+ "pixabay_deadlift_67000.mp4": {
+  "file": "pixabay_deadlift_67000.mp4",
+  "exercise": "deadlift",
+  "license": "Pixabay Content License",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 13.7,
+  "frames": 573,
+  "side_view_score": 60.82209487290826,
+  "yaw_deg": 17.630057307191283,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.154455806310857,
+  "keypoint_conf": 0.8790621569695481,
+  "reps": 13,
+  "reserve_max": 65.8,
+  "quality_badge": "참고용 (고중량·모델 한계)",
+  "movers": [
+   [
+    "팔 앞(이두·상완근)",
+    24.1
+   ],
+   [
+    "앞어깨(전면삼각근)",
+    14.2
+   ],
+   [
+    "뒤허벅지(햄스트링)",
+    13.2
+   ],
+   [
+    "엉덩이(둔근)",
+    11.3
+   ]
+  ],
+  "form": [
+   [
+    "바 경로",
+    "check"
+   ],
+   [
+    "후반 자세 변화",
+    "good"
+   ],
+   [
+    "올리는 속도",
+    "info"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 18° 벗어남: 수평 거리(모멘트 암)가 최대 약 4.7% 과소평가될 수 있습니다.",
+   "키포인트 장기 결측 102 프레임-랜드마크: 해당 구간 계산 신뢰도가 낮습니다.",
+   "원판 스케일과 신장 스케일이 12% 다릅니다(원판 지름 입력값·검출 확인 필요)."
+  ],
+  "checks": {
+   "side_view_detect": false
+  }
+ },
+ "pixabay_bench_66999.mp4": {
+  "file": "pixabay_bench_66999.mp4",
+  "exercise": "bench",
+  "license": "Pixabay Content License",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 15.7,
+  "frames": 730,
+  "side_view_score": 81.25652598042619,
+  "yaw_deg": 8.434563308808219,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.09915047701375602,
+  "keypoint_conf": 0.9288450953037772,
+  "reps": 13,
+  "reserve_max": 64.5,
+  "quality_badge": "참고용 (고중량·모델 한계)",
+  "movers": [
+   [
+    "팔 뒤(삼두근)",
+    35.6
+   ],
+   [
+    "가슴(대흉근)",
+    17.1
+   ],
+   [
+    "앞어깨(전면삼각근)",
+    16.9
+   ],
+   [
+    "팔 앞(이두·상완근)",
+    15.0
+   ]
+  ],
+  "form": [
+   [
+    "최저점 전완 각도",
+    "check"
+   ],
+   [
+    "올리는 속도",
+    "check"
+   ]
+  ],
+  "warnings": [
+   "원판 스케일과 신장 스케일이 10% 다릅니다(원판 지름 입력값·검출 확인 필요)."
+  ],
+  "checks": {
+   "side_view_detect": false
+  }
+ },
+ "pixabay_row_30417.mp4": {
+  "file": "pixabay_row_30417.mp4",
+  "exercise": "row",
+  "license": "Pixabay Content License",
+  "expected": {
+   "side_view": false
+  },
+  "status": "ok",
+  "seconds": 10.4,
+  "frames": 452,
+  "side_view_score": 35.272399486027254,
+  "yaw_deg": 29.127420231287736,
+  "tier": "D",
+  "calibration": "height",
+  "calib_conf": 0.6448605417361302,
+  "keypoint_conf": 0.8060756771701627,
+  "reps": 5,
+  "reserve_max": 11.6,
+  "quality_badge": "촬영 각도 주의",
+  "movers": [
+   [
+    "종아리",
+    65.3
+   ],
+   [
+    "뒤허벅지(햄스트링)",
+    27.2
+   ],
+   [
+    "앞허벅지(대퇴사두근)",
+    2.1
+   ],
+   [
+    "허벅지 안쪽(내전근)",
+    1.5
+   ]
+  ],
+  "form": [
+   [
+    "상체 반동",
+    "check"
+   ],
+   [
+    "올리는 속도",
+    "info"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 29° 벗어남: 2D 시상면 가정이 크게 어긋납니다. 정측면 90°에서 재촬영을 권장합니다.",
+   "키포인트 장기 결측 516 프레임-랜드마크: 해당 구간 계산 신뢰도가 낮습니다.",
+   "원판을 충분히 검출하지 못해 신장 기반 스케일과 관절 기반 바 위치 추정을 사용합니다."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ },
+ "pixabay_row_67000.mp4": {
+  "file": "pixabay_row_67000.mp4",
+  "exercise": "row",
+  "license": "Pixabay Content License",
+  "expected": {
+   "side_view": true,
+   "reps_approx": 13
+  },
+  "status": "ok",
+  "seconds": 13.4,
+  "frames": 573,
+  "side_view_score": 60.82209487290826,
+  "yaw_deg": 17.630057307191283,
+  "tier": "D",
+  "calibration": "plate+height",
+  "calib_conf": 0.154455806310857,
+  "keypoint_conf": 0.8790621569695481,
+  "reps": 13,
+  "reserve_max": 65.8,
+  "quality_badge": "참고용 (고중량·모델 한계)",
+  "movers": [
+   [
+    "팔 앞(이두·상완근)",
+    24.1
+   ],
+   [
+    "앞어깨(전면삼각근)",
+    14.2
+   ],
+   [
+    "뒤허벅지(햄스트링)",
+    13.2
+   ],
+   [
+    "엉덩이(둔근)",
+    11.3
+   ]
+  ],
+  "form": [
+   [
+    "상체 반동",
+    "check"
+   ],
+   [
+    "올리는 속도",
+    "info"
+   ]
+  ],
+  "warnings": [
+   "정측면에서 약 18° 벗어남: 수평 거리(모멘트 암)가 최대 약 4.7% 과소평가될 수 있습니다.",
+   "키포인트 장기 결측 102 프레임-랜드마크: 해당 구간 계산 신뢰도가 낮습니다.",
+   "원판 스케일과 신장 스케일이 12% 다릅니다(원판 지름 입력값·검출 확인 필요)."
+  ],
+  "checks": {
+   "side_view_detect": true
+  }
+ }
+}

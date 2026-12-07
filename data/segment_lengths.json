@@ -1,0 +1,38 @@
+{
+  "_doc": "신장(H) 대비 높이·길이 비율.",
+  "_source": "Drillis R & Contini R (1966), Winter (2009) Fig 4.1 수록",
+  "_verification": "2026-11-29 Gemini 웹 대조: 전부 일치 확인",
+  "heights": {
+    "ankle": 0.039,
+    "knee": 0.285,
+    "greater_trochanter": 0.530,
+    "shoulder": 0.818
+  },
+  "lengths": {
+    "upper_arm": 0.186,
+    "forearm": 0.146,
+    "hand": 0.108,
+    "foot": 0.152,
+    "shoulder_width": 0.259,
+    "hip_width": 0.191
+  },
+  "derived": {
+    "_doc": "heights 에서 계산: shank = knee - ankle, thigh = greater_trochanter - knee, trunk = shoulder - greater_trochanter",
+    "shank": 0.246,
+    "thigh": 0.245,
+    "trunk_hip_to_shoulder": 0.288
+  },
+  "approximations": {
+    "_status": "unverified_approximation",
+    "_doc": "키포인트로 직접 보이지 않는 점의 근사 위치. 합성 생성기와 3D 어댑터가 같은 값을 쓴다.",
+    "head_com_above_shoulder_frac_H": 0.11,
+    "knuckle_frac_of_hand_length": 0.5,
+    "bar_in_palm_frac_of_hand_length": 0.35
+  },
+  "l5s1_location": {
+    "_status": "unverified_approximation",
+    "_doc": "2D 고관절-어깨 선 위의 L5/S1 위치. 문헌 회귀식을 확인하지 못해(Gemini 대조: 확인 안 됨) 해부학적 근사값을 쓴다. 리포트에 이 가정과 민감도를 표시한다.",
+    "fraction_hip_to_shoulder": 0.15,
+    "posterior_offset_m": 0.0
+  }
+}

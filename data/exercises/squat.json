@@ -1,0 +1,28 @@
+{
+  "id": "squat",
+  "display_name": "백 스쿼트",
+  "load_point": "bar_on_back",
+  "default_bar_position": "high_bar",
+  "rep_signal": "bar_y",
+  "first_phase": "eccentric",
+  "dofs": ["ankle", "knee", "hip", "l5s1"],
+  "key_joints": ["knee", "l5s1", "hip"],
+  "group_roles": {
+    "quadriceps": "target",
+    "glutes": "synergist",
+    "adductors": "synergist",
+    "hamstrings": "compensator",
+    "erectors": "compensator",
+    "calves": "synergist",
+    "hip_flexors": "antagonist",
+    "abdominals": "antagonist",
+    "dorsiflexors": "antagonist"
+  },
+  "report_groups": ["quadriceps", "glutes", "hamstrings", "erectors", "adductors"],
+  "bar_offset_from_shoulder_m": {
+    "_doc": "원판을 검출하지 못했을 때 바 위치 추정용. 몸통 좌표 (전방 +, 위 +) [m].",
+    "_status": "unverified_approximation",
+    "high_bar": [-0.05, 0.04],
+    "low_bar": [-0.06, -0.02]
+  }
+}

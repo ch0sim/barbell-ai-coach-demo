@@ -1,0 +1,17 @@
+﻿# 가상환경·캐시
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# 로컬 설정·비밀정보
+.claude/
+.env
+.env.*
+.streamlit/secrets.toml
+# 대용량 실행파일·압축본
+*.exe
+*.zip
+
+# Pixabay 영상은 재배포 금지 → tools/fetch_pixabay_videos.py 로 받기
+samples/real/pixabay_*.mp4

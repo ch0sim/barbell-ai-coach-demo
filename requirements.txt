@@ -1,0 +1,11 @@
+# 필수 의존성 — Python 3.13 / Windows 11 에서 설치 가능 확인 (2026-11-29, pip index versions)
+numpy>=2.2
+scipy>=1.14
+pydantic>=2.9,<3
+pandas>=2.2
+mediapipe>=0.10.30        # Tasks API(PoseLandmarker) 전용. 레거시 mp.solutions 는 제거됨. 확인된 최신 1.2.3
+opencv-contrib-python>=4.10   # mediapipe 가 이 패키지를 의존성으로 설치함. opencv-python 과 동시 설치 금지(cv2 충돌)
+imageio-ffmpeg>=0.5       # 브라우저 재생용 H.264 인코딩
+plotly>=6
+streamlit>=1.40
+pytest>=8

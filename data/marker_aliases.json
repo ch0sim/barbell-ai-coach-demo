@@ -1,0 +1,34 @@
+{
+  "_doc": [
+    "마커 이름 정규화: 소문자, '.' → '_'. {s} = 측면 문자(r 또는 l).",
+    "OpenCap _study 증강 마커와 비디오 키포인트(OpenPose 계열) 이름. 전체 목록은 원문 미확인(Gemini 대조) → 실제 파일에서 못 찾은 마커는 경고로 표시되고 여기에 추가하면 된다.",
+    "앞쪽 후보가 우선."
+  ],
+  "sided": {
+    "asis":        ["{s}_asis_study", "{s}asis", "{s}_asis"],
+    "psis":        ["{s}_psis_study", "{s}psis", "{s}_psis"],
+    "hip":         ["{s}hip", "{s}_hip", "{s}_hjc"],
+    "knee_lat":    ["{s}_knee_study", "{s}_lknee", "{s}lknee", "{s}_knee_lat"],
+    "knee_med":    ["{s}_mknee_study", "{s}_mknee", "{s}mknee", "{s}_knee_med"],
+    "knee":        ["{s}knee", "{s}_knee"],
+    "ankle_lat":   ["{s}_ankle_study", "{s}_lankle", "{s}lankle", "{s}_ankle_lat"],
+    "ankle_med":   ["{s}_mankle_study", "{s}_mankle", "{s}mankle", "{s}_ankle_med"],
+    "ankle":       ["{s}ankle", "{s}_ankle"],
+    "heel":        ["{s}_calc_study", "{s}heel", "{s}_heel", "{s}_calc"],
+    "toe":         ["{s}_toe_study", "{s}bigtoe", "{s}_toe", "{s}toe"],
+    "shoulder":    ["{s}_shoulder_study", "{s}shoulder", "{s}_shoulder"],
+    "elbow_lat":   ["{s}_lelbow_study", "{s}_elbow_lat"],
+    "elbow_med":   ["{s}_melbow_study", "{s}_elbow_med"],
+    "elbow":       ["{s}elbow", "{s}_elbow"],
+    "wrist_lat":   ["{s}_lwrist_study", "{s}_wrist_lat"],
+    "wrist_med":   ["{s}_mwrist_study", "{s}_wrist_med"],
+    "wrist":       ["{s}wrist", "{s}_wrist"],
+    "ear":         ["{s}ear", "{s}_ear"],
+    "bar":         ["bar_{s}", "{s}_bar", "bar{s}", "{s}bar"]
+  },
+  "single": {
+    "neck":  ["neck", "c7", "c7_study"],
+    "nose":  ["nose"],
+    "bar":   ["bar", "barbell", "bar_center"]
+  }
+}

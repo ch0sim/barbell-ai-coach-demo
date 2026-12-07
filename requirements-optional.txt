@@ -1,0 +1,4 @@
+# 선택 의존성 — 없어도 앱과 테스트는 전부 동작해야 함
+opensim==4.6              # PyPI 공식 배포(4.6~), cp313 win_amd64 wheel 확인. .osim 모델 로드·모멘트 암 재추출용
+ultralytics               # YOLO-Pose 대체 백엔드 (torch 포함, 대용량)
+anthropic                 # LLM 리포트 보강 (API 키가 있을 때만 사용)
